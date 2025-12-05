@@ -23,8 +23,8 @@ class _TextToSignTranslateState extends State<TextToSignTranslate> {
     'ස්තුතියි': 'assets/video/thank_you.mp4',
     'ayubowan': 'assets/video/ayubowan.mp4',
     'ආයුබෝවන්': 'assets/video/ayubowan.mp4',
-    'howareyou': 'assets/video/how_are_you.mp4',
-    'ඔබටකොහොමද': 'assets/video/how_are_you.mp4',
+    'how are you': 'assets/video/how_are_you.mp4',
+    'ඔබට කොහොමද': 'assets/video/how_are_you.mp4',
     'alright': 'assets/video/alright.mp4',
     'හරි': 'assets/video/alright.mp4',
   };
